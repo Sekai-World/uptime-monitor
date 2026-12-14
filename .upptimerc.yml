@@ -11,6 +11,9 @@ sites:
     url: https://strapi.sekai.best
   - name: Storage
     url: https://storage.sekai.best/sekai-best-assets/models.json
+    # Storage only allows known user agents (Cloudflare WAF); Upptime's default "upptime.js.org" is blocked.
+    headers:
+      - "User-Agent: SekaiStatus/1.0"
 
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
